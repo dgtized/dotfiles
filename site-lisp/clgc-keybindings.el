@@ -197,7 +197,7 @@
     (keymap-set map "M-," 'cider-pop-back)
     (keymap-set map "C-c ." 'cider-pprint-eval-last-sexp)
     (keymap-set map "C-x 4 M-." 'cider-find-dwim-other-window)
-    (keymap-set map "C-c , g" 'cider-eval-to-test-example)))
+    (keymap-set map "C-c ;" 'cider-eval-to-test-example)))
 
 (keymap-global-set "C-<f10>" 'menu-bar-mode)
 (keymap-global-set "C-<f11>" 'clgc-toggle-monitor)
