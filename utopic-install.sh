@@ -133,6 +133,12 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
      mv -vf chromedriver-linux64/chromedriver "$HOME/usr/bin/chromedriver" &&
      rm -vf chromedriver-linux64.zip && rm -rf chromedriver-linux64)
 
+(export HEADLESS=https://storage.googleapis.com/chrome-for-testing-public/152.0.7977.64/linux64/chrome-headless-shell-linux64.zip &&
+     mkdir -p "$HOME/usr/bin" && curl "${HEADLESS}" -o chrome-headless-shell-linux64.zip &&
+     unzip chrome-headless-shell-linux64.zip &&
+     mv -vf chrome-headless-shell-linux64/chrome-headless-shell "$HOME/usr/bin/chrome-headless-shell" &&
+     rm -vf chrome-headless-shell-linux64.zip && rm -rf chrome-headless-shell-linux64)
+
 # firefox driver
 # (export V='v0.33.0' &&
 #      export FIREFOX=https://github.com/mozilla/geckodriver/releases/download/${V}/geckodriver-${V}-linux64.tar.gz &&
