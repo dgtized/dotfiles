@@ -133,7 +133,8 @@
               vterm web-mode web-server wgrep-ag wgsl-mode winnow xterm-color
               yaml-mode yard-mode yari zenburn-theme))
  '(safe-local-variable-values
-   '((eval
+   '((cider-clojure-cli-global-options . "-A:perf")
+     (eval
       (lambda nil
         (when (not (featurep 'recursive-reveries))
           (let
