@@ -51,7 +51,9 @@
       sentence-end-double-space nil
       ;; originally 'tty, but should force C-l to fix display issues
       recenter-redisplay t
-      split-height-threshold 160)
+      split-height-threshold 160
+      ;; force pgtk to not wait on stale wayland updates
+      pgtk-wait-for-event-timeout 0.001)
 
 ;; Clipboard and Selection
 (setq select-enable-clipboard t
