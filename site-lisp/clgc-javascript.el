@@ -8,6 +8,7 @@
         js2-auto-indent-p t
         js2-cleanup-whitespace t
         js2-indent-on-enter-key nil
+        js2-strict-missing-semi-warning nil
         js2-use-ast-for-indentation-p t))
 
 (add-hook 'js2-mode-hook 'my-js2-mode-hook)
