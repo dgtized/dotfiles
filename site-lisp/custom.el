@@ -130,8 +130,8 @@
               sly-asdf sly-macrostep sly-quicklisp smartparens smartscan smex
               solarized-theme starter-kit-eshell string-inflection swiper
               symbol-overlay terraform-mode tuareg undo-tree visual-fill-column
-              vterm web-mode web-server wgrep-ag wgsl-mode winnow yaml-mode
-              yard-mode yari zenburn-theme))
+              vterm web-mode web-server wgrep-ag wgsl-mode winnow xterm-color
+              yaml-mode yard-mode yari zenburn-theme))
  '(safe-local-variable-values
    '((eval
       (lambda nil
