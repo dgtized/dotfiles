@@ -1,15 +1,14 @@
 #!/bin/bash
 
 # outline from https://www.masteringemacs.org/article/speed-up-emacs-libjansson-native-elisp-compilation
+mkdir -p "${HOME}/code/upstream/"
 
-mkdir -p ~/code/upstream
-pushd ~/code/upstream
-
-if ! test -d emacs; then
-    git clone https://git.savannah.gnu.org/git/emacs.git
+REPO="${HOME}/code/upstream/emacs"
+if ! test -d "${REPO}"; then
+    git clone https://git.savannah.gnu.org/git/emacs.git "${REPO}"
 fi
 
-pushd emacs
+cd "${REPO}" || exit 1
 
 git checkout master
 git pull --rebase
