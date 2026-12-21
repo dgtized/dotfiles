@@ -131,7 +131,7 @@
               solarized-theme starter-kit-eshell string-inflection swiper
               symbol-overlay terraform-mode tuareg undo-tree visual-fill-column
               vterm web-mode web-server wgrep-ag wgsl-mode winnow xterm-color
-              yaml-mode yard-mode yari zenburn-theme))
+              yaml-mode yard-mode yari yasnippet zenburn-theme))
  '(safe-local-variable-values
    '((cider-clojure-cli-global-options . "-A:perf")
      (eval
