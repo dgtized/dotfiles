@@ -19,6 +19,9 @@
 (add-hook 'after-save-hook 'executable-make-buffer-file-executable-if-script-p)
 (add-hook 'shell-mode-hook 'ansi-color-for-comint-mode-on)
 
+(require 'ansi-color)
+(add-hook 'compilation-filter-hook 'ansi-color-compilation-filter)
+
 (setq compilation-ask-about-save nil
       compilation-read-command t
       compilation-window-height 12)
