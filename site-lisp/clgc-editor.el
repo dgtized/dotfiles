@@ -11,6 +11,7 @@
 (require 'clgc-shell)
 (require 'clgc-sql)
 (require 'clgc-magit)
+(require 'clgc-esp32)
 
 ;; make highlight standard /etc files
 (require 'generic)
