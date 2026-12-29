@@ -38,8 +38,10 @@
 
 (require 'chruby)
 
-(defadvice inf-ruby-console-auto (before activate-rvm-for-robe activate)
+(defun clgc-activate-chruby-for-robe ()
   (chruby-use-corresponding))
+
+(advice-add 'inf-ruby-console-auto :before #'clgc-activate-chruby-for-robe)
 
 (defun clgc-chruby-default () (chruby "ruby-3.2.2"))
 
