@@ -36,11 +36,14 @@ fi
 ./autogen.sh &&
     ./configure --build=x86_64-linux-gnu \
      --prefix="$HOME/usr" --program-transform-name='s/^emacs/gccmacs/' \
-     --disable-silent-rules --with-modules \
-     --with-tree-sitter --with-native-compilation=aot --with-mailutils --with-no-xwidgets \
+     --disable-silent-rules \
+     --with-pgtk --with-no-xwidgets \
+     --with-modules --with-mailutils \
+     --with-tree-sitter --with-json --with-native-compilation=aot \
      'CFLAGS=-g -O2 -fstack-protector-strong -Wformat -Werror=format-security' \
      'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2' \
-     'LDFLAGS=-Wl,-Bsymbolic-functions -Wl,-z,relro'
+     'LDFLAGS=-Wl,-Bsymbolic-functions -Wl,-z,relro' \
+     build_alias=x86_64-linux-gnu
 
 /usr/bin/time make -j "$JOBS" bootstrap &&
     /usr/bin/time make -j "$JOBS"
