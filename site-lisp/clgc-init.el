@@ -51,7 +51,12 @@
       sentence-end-double-space nil
       ;; originally 'tty, but should force C-l to fix display issues
       recenter-redisplay t
-      split-height-threshold 160)
+      split-height-threshold 160
+      split-width-threshold 160)
+
+;; auto-balance windows after splits
+(advice-add 'split-window-below :after #'balance-windows)
+(advice-add 'split-window-right :after #'balance-windows)
 
 ;; Clipboard and Selection
 (setq select-enable-clipboard t
