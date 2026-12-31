@@ -55,8 +55,8 @@
                                           (rss . number) (etime . tramp-ps-time)
                                           (pcpu . number) (pmem . number) (args)))
      (tramp-connection-local-busybox-ps-profile
-      (tramp-process-attributes-ps-args "-o"
-                                        "pid,user,group,comm=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      (tramp-process-attributes-ps-args "-o" "pid=abcdefg" "-o"
+                                        "user,group,comm=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
                                         "-o" "stat=abcde" "-o"
                                         "ppid,pgid,tty,time,nice,etime,args")
       (tramp-process-attributes-ps-format (pid . number) (user . string)
@@ -108,7 +108,7 @@
               clj-refactor clojure-mode clojure-mode-extra-font-locking
               clojure-snippets coffee-mode color-identifiers-mode
               command-log-mode company-inf-ruby counsel counsel-projectile cov
-              coverage crux csharp-mode diminish dockerfile-mode elm-mode
+              coverage crux csharp-mode diminish dockerfile-mode eat elm-mode
               elmacro epresent espresso-theme evil expand-region f feature-mode
               flash-region flatui-theme flx-ido flycheck-clj-kondo
               flycheck-clojure flycheck-credo flycheck-dialyxir
